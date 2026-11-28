@@ -1,46 +1,47 @@
-=== Draggable Content ===
-Contributors:		bplugins, muradwahid, abuhayat
-Donate link:		https://gum.co/wpdonate/
-Tags:			dragable, content, block, video, audio
-Requires at least:	6.3
-Tested up to:		6.8
-Stable tag:		1.0.0
-Requires PHP:		7.2
-License:		GPLv3 or later
-License URI:		http://www.gnu.org/licenses/gpl-3.0.html 
+=== Draggable Content – create layouts visitors can move and explore ===
+Contributors: bplugins, muradwahid
+Tags: block, draggable, content builder, layout manager, movable content
+Tested up to: 6.9
+Stable tag: 1.0.1
+Requires PHP: 7.2
+Requires at least: 6.3
+Donate link: https://gum.co/wpdonate/
+License: GPLv3 or later
+License URI: http://www.gnu.org/licenses/gpl-3.0.html 
 
-Constants can be placed inside draggable cards, which users can then move to any location on the page in the frontend
+Add a draggable content block to Gutenberg – place text, images, and videos in movable cards and drag badges to the exact position you want. 
 
 == Description ==
 
-Constants can be placed inside draggable cards, which users can then move to any location on the page in the frontend
+**Give your pages a playful, interactive touch with content cards and badges you can drag to the exact position you want.**
 
+### Why Draggable Content?
 
-### Key features include:
-- Simple drag and drop functionality
-- Customizable content blocks that can contain text, images, videos or other media
-- Block settings to control appearance and behavior
-- Smooth animations and positioning
-- Compatible with all modern browsers
+Most drag-and-drop solutions are bloated page builders. **Draggable Content** is a specialized Gutenberg block that does one thing exceptionally well: it gives you a completely draggable content element with complete control over badge placement through intuitive drag functionality.
 
-= How to use Draggable Content =
-- First, install the Draggable Content plugin from the WordPress dashboard.
-- Add the Draggable Content from the block category called "widgets" in the Gutenberg editor.
-- You can change block settings from the right-side settings sidebar.
-- Enjoy!
+Only the badge element itself is draggable – no other content is affected – so your layout stays intact while you position elements with smooth, precise movement. Cards can hold text, images, videos, and other media, and everything works in all modern browsers.
 
-* For installation help click on Installation Tab
+### Free Features
 
+- **Precise Badge Dragging:** Only the badge element is draggable, so no other content is affected.
+- **Exact Positioning:** Drag your badge to exact positions with smooth, precise movement.
+- **Flexible Content:** Cards can contain text, images, videos, or other media.
+- **Block Settings:** Control appearance and behavior from the block sidebar.
+- **Smooth Animations:** Polished animation and positioning out of the box.
+- **Browser Support:** Compatible with all modern browsers.
 
-### User Feedback
+### How to Use – Quick Start
 
-#### - Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
+1. Install the **Draggable Content** plugin from the WordPress dashboard.
+2. In the Gutenberg editor, add **Draggable Content** from the "widgets" block category.
+3. Adjust the block settings from the right-side settings sidebar.
+4. Publish and enjoy!
 
+Did you like this plugin? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback').
 
 ### ⭐ Check out the Parent Plugin of this plugin-
 
 🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
-
 
 ### ⭐ Check out our other WordPress Plugins-
 
@@ -56,26 +57,31 @@ Constants can be placed inside draggable cards, which users can then move to any
 
 🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
-
 == Installation ==
 
-### From Gutenberg Editor:
-1. Go to the WordPress Block/Gutenberg Editor
-2. Search For **Draggable Content**
-3. Click on the **Draggable Content** to add the block
+**From your WordPress dashboard (recommended):**
 
-### Download & Upload:
-1. Download the **Draggable Content** plugin (*.zip file*)
-2. In your admin area, go to the Plugins menu and click on **Add New**
-3. Click on **Upload Plugin** and choose the **`draggable-content.zip`** file and click on **Install Now**
-4. Activate the plugin and Enjoy!
+1. Go to **Plugins → Add New**.
+2. Search for **"Draggable Content"**.
+3. Click **Install Now**, then **Activate**.
+4. Add the **Draggable Content** block to any post or page from the Gutenberg editor.
 
-### Manually:
-1. Download and upload the **Draggable Content** plugin to the **`/wp-content/plugins/`** directory
-2. Activate the plugin through the Plugins menu in WordPress
+**Manual installation:**
 
+1. Download the **Draggable Content** plugin (*.zip file*).
+2. In your admin area, go to **Plugins → Add New** and click **Upload Plugin**.
+3. Choose the **`draggable-content.zip`** file and click **Install Now**.
+4. Activate the plugin through the **Plugins** menu in WordPress.
 
 == Frequently Asked Questions ==
+
+= What content can I put inside a draggable card? =
+
+Cards are customizable content blocks that can contain text, images, videos, or other media.
+
+= Is everything on the page draggable? =
+
+No. Only the badge element itself is draggable – no other content is affected, so your layout stays stable.
 
 = Does it work with any WordPress theme? =
 
@@ -85,29 +91,24 @@ Yes, it will work with any standard WordPress theme.
 
 Yes, you can change block settings from the Gutenberg block editor's right sidebar.
 
-= How many times can I reuse a block? =
+= How many times can I reuse the block? =
 
-You can use unlimited times as you want.
+You can use the block unlimited times across your site.
 
 = Where can I get support? =
 
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/draggable-content/)
 
-
 == Screenshots ==
 
-1. Screenshot 1
-2. Screenshot 2
-
+1. Add Draggable Content
+2. Gutenberg Settings
+3. Preview
 
 == Changelog ==
 
+= 1.0.1 - 13 Oct 25 =
+* Added Advanced options
+
 = 1.0.0 =
 * Initial Release
-
-
-* Public source code GitHub link for review, study, and contribute.
-
-https://github.com/bplugins/draggable-content
-
-For more information on how to contribute to this plugin, please visit our GitHub repository.

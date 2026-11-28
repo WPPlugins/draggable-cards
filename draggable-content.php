@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Draggable Content
- * Description: A block for displaying a draggable content."
- * Version: 1.0.0
+ * Description: A block for displaying a draggable content.
+ * Version: 1.0.1
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'DRGABL_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'DRGABL_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'DRGABL_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'DRGABL_DIR_PATH', plugin_dir_path( __FILE__ ) );
 
